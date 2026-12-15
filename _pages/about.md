@@ -47,19 +47,19 @@ _Under Submission_
 Efficient strong 2-source non-malleable extractor for any linear min-entropy.\
 [Divesh Aggarwal](https://sites.google.com/site/diveshhomepage/), [Pranjal Dutta](https://sites.google.com/view/pduttashomepage), [Saswata Mukherjee](https://sites.google.com/view/saswata/home), Satyajeet Nagargoje, [Maciej Obremski](https://sites.google.com/view/maciejobremski)\
 _CRYPTO 2025_  
-[ECCC](https://eccc.weizmann.ac.il/report/2025/108/), [EPRINT](https://eprint.iacr.org/2025/1421.pdf)
+[ECCC](https://eccc.weizmann.ac.il/report/2025/108/), [EPRINT](https://eprint.iacr.org/2025/1421)
 
 
 Hilbert Functions and Low-Degree Randomness Extractors.  
 [Alexander Golovnev](https://golovnev.org), [Zeyu Guo](https://zeyuguo.bitbucket.io), [Pooya Hatami](https://pooyahatami.org), Satyajeet Nagargoje, [Chao Yan](https://sites.google.com/georgetown.edu/chao-yan/home)  
 _RANDOM 2024_  
-[ECCC](https://eccc.weizmann.ac.il/report/2024/092/), [ARXIV](https://arxiv.org/pdf/2405.10277)
+[ECCC](https://eccc.weizmann.ac.il/report/2024/092/), [ARXIV](https://arxiv.org/abs/2405.10277)
 
 
 Range Avoidance for Constant-Depth Circuits: Hardness and Algorithms.  
 [Karthik Gajulapalli](https://kgajulapalli.org), [Alexander Golovnev](https://golovnev.org), Satyajeet Nagargoje, [Sidhant Saraogi](https://sarsid.github.io).  
 _RANDOM 2023_  
-[PDF](https://eccc.weizmann.ac.il/report/2023/021/), [ARXIV](https://arxiv.org/pdf/2303.05044)
+[PDF](https://eccc.weizmann.ac.il/report/2023/021/), [ARXIV](https://arxiv.org/abs/2303.05044)
 
 **MISCELLANEOUS**  
 Outside of work I like to climb, bike and hike. Amongst some of the places I have climbed include the New River Gorge, Carderock, Staunton State Park, Annapolis Rock, Joshua Tree Natioanal Park. Yes, I am on mountain project and the guy in the [green sunhoodie](https://www.mountainproject.com/route/110261733/infatuation) is me!
